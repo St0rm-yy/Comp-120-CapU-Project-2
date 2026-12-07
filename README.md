@@ -6,5 +6,5 @@ A simple Arduino based game. Simon Says is played by the player through the Ardu
 
 ## The Circuit
 An Arduino R3 Uno is used as the base for this game, it's connected to a breadboard which houses all the components. Pins 8 and 9 are used to control the LED, while pins 2 and 3 are used to read inputs from the button, as well as pin 13 being used to control the piezo. This can be seen through the attached picture below![TinkerCad Simulation.png](https://github.com/St0rm-yy/Comp-120-CapU-Project-2/blob/main/TinkerCad%20Simulation.png) 
-Which is also linked here if you'd like to take a closer look. !([TinkerCad Simulation.png](https://github.com/St0rm-yy/Comp-120-CapU-Project-2/blob/main/TinkerCad%20Simulation.png))
+Which is also linked here if you'd like to take a closer look. ([TinkerCad Simulation.png](https://github.com/St0rm-yy/Comp-120-CapU-Project-2/blob/main/TinkerCad%20Simulation.png))
 
